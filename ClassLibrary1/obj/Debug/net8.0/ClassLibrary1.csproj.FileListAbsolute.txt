@@ -1,0 +1,11 @@
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\bin\Debug\net8.0\ClassLibrary1.deps.json
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\bin\Debug\net8.0\ClassLibrary1.dll
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\bin\Debug\net8.0\ClassLibrary1.pdb
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.AssemblyInfoInputs.cache
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.AssemblyInfo.cs
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.csproj.CoreCompileInputs.cache
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.dll
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\refint\ClassLibrary1.dll
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.pdb
+C:\Proyectos\Vulnerabilidades\ClassLibrary1\obj\Debug\net8.0\ref\ClassLibrary1.dll
