@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\SOLID\\ConsoleForSOLID\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C91E7036-7F73-4743-BE24-15EF1BB47301}|..\\BuenasPracticas\\BuenasPracticas.csproj|c:\\proyectos\\solid\\buenaspracticas\\bombillo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5B8B6E-F8D8-4155-B5A4-FAEAEB681940}|..\\ClassLibrary1\\MalasPracticas.csproj|c:\\proyectos\\solid\\classlibrary1\\bombillo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5B8B6E-F8D8-4155-B5A4-FAEAEB681940}|..\\ClassLibrary1\\MalasPracticas.csproj|c:\\proyectos\\solid\\classlibrary1\\impresorabasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C91E7036-7F73-4743-BE24-15EF1BB47301}|..\\BuenasPracticas\\BuenasPracticas.csproj|c:\\proyectos\\solid\\buenaspracticas\\impresorabasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5B8B6E-F8D8-4155-B5A4-FAEAEB681940}|..\\ClassLibrary1\\MalasPracticas.csproj|c:\\proyectos\\solid\\classlibrary1\\ave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C91E7036-7F73-4743-BE24-15EF1BB47301}|..\\BuenasPracticas\\BuenasPracticas.csproj|c:\\proyectos\\solid\\buenaspracticas\\ave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C91E7036-7F73-4743-BE24-15EF1BB47301}|..\\BuenasPracticas\\BuenasPracticas.csproj|c:\\proyectos\\solid\\buenaspracticas\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5B8B6E-F8D8-4155-B5A4-FAEAEB681940}|..\\ClassLibrary1\\MalasPracticas.csproj|c:\\proyectos\\solid\\classlibrary1\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C91E7036-7F73-4743-BE24-15EF1BB47301}|..\\BuenasPracticas\\BuenasPracticas.csproj|c:\\proyectos\\solid\\buenaspracticas\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23A97F6-B13B-4F4A-B9A2-CB1456AC7012}|ConsoleForSOLID.csproj|c:\\proyectos\\solid\\consoleforsolid\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23A97F6-B13B-4F4A-B9A2-CB1456AC7012}|ConsoleForSOLID.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5B8B6E-F8D8-4155-B5A4-FAEAEB681940}|..\\ClassLibrary1\\MalasPracticas.csproj|c:\\proyectos\\solid\\classlibrary1\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bombillo.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Bombillo.cs",
+              "RelativeDocumentMoniker": "..\\BuenasPracticas\\Bombillo.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Bombillo.cs",
+              "RelativeToolTip": "..\\BuenasPracticas\\Bombillo.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAArwBUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T00:01:50.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bombillo.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Bombillo.cs",
+              "RelativeDocumentMoniker": "..\\ClassLibrary1\\Bombillo.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Bombillo.cs",
+              "RelativeToolTip": "..\\ClassLibrary1\\Bombillo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T00:00:45.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ImpresoraBasica.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\BuenasPracticas\\ImpresoraBasica.cs",
+              "RelativeDocumentMoniker": "..\\BuenasPracticas\\ImpresoraBasica.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\BuenasPracticas\\ImpresoraBasica.cs",
+              "RelativeToolTip": "..\\BuenasPracticas\\ImpresoraBasica.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T23:23:47.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImpresoraBasica.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\ClassLibrary1\\ImpresoraBasica.cs",
+              "RelativeDocumentMoniker": "..\\ClassLibrary1\\ImpresoraBasica.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\ClassLibrary1\\ImpresoraBasica.cs",
+              "RelativeToolTip": "..\\ClassLibrary1\\ImpresoraBasica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T23:22:19.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ave.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Ave.cs",
+              "RelativeDocumentMoniker": "..\\BuenasPracticas\\Ave.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Ave.cs",
+              "RelativeToolTip": "..\\BuenasPracticas\\Ave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T23:14:14.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ave.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Ave.cs",
+              "RelativeDocumentMoniker": "..\\ClassLibrary1\\Ave.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Ave.cs",
+              "RelativeToolTip": "..\\ClassLibrary1\\Ave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T23:13:47.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Pago.cs",
+              "RelativeDocumentMoniker": "..\\ClassLibrary1\\Pago.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Pago.cs",
+              "RelativeToolTip": "..\\ClassLibrary1\\Pago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T23:08:39.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Pago.cs",
+              "RelativeDocumentMoniker": "..\\BuenasPracticas\\Pago.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Pago.cs",
+              "RelativeToolTip": "..\\BuenasPracticas\\Pago.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T23:06:20.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Factura.cs",
+              "RelativeDocumentMoniker": "..\\BuenasPracticas\\Factura.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\BuenasPracticas\\Factura.cs",
+              "RelativeToolTip": "..\\BuenasPracticas\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T22:47:15.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Factura.cs",
+              "RelativeDocumentMoniker": "..\\ClassLibrary1\\Factura.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\ClassLibrary1\\Factura.cs",
+              "RelativeToolTip": "..\\ClassLibrary1\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T22:45:30.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proyectos\\SOLID\\ConsoleForSOLID\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Proyectos\\SOLID\\ConsoleForSOLID\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T22:41:59.531Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
